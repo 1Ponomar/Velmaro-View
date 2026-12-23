@@ -3,13 +3,11 @@
 </p>
 <h1 align="center">Velmaro View</h1>
 <p align="center"><b>Быстрый и минималистичный просмотрщик изображений и PDF для Windows</b><br>Fast, minimalist image and PDF viewer for Windows</p>
-
-<h2 align="center"><a href="https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.0/VelmaroView-2.4.0-Setup-x64.exe">⬇ Скачать Velmaro View 2.4.0 для Windows</a></h2>
-<p align="center">Windows 10 / 11 x64 &nbsp;·&nbsp; 96,28 МБ &nbsp;·&nbsp; 20 languages &nbsp;·&nbsp; Free for personal use<br>
-<a href="https://github.com/1Ponomar/Velmaro-View/releases/latest">Первый публичный релиз / First public release</a></p>
+<h2 align="center"><a href="https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.4/VelmaroView-2.4.4-Setup-x64.exe">⬇ Скачать Velmaro View 2.4.4 для Windows</a></h2>
+<p align="center">Windows 10 / 11 x64 &nbsp;·&nbsp; 96,21 МБ &nbsp;·&nbsp; 20 languages &nbsp;·&nbsp; Free for personal use<br>
+<a href="https://github.com/1Ponomar/Velmaro-View/releases/latest">Текущая версия и список изменений / Current release and changelog</a></p>
 
 ---
-
 ## Velmaro View в действии
 
 <p align="center">
@@ -20,7 +18,7 @@
 | Пипетка и палитра | Сравнение изображений |
 |---|---|
 | [![Пипетка и палитра](screenshots/02-color-picker.jpg)](screenshots/02-color-picker.jpg) | [![Сравнение изображений](screenshots/03-comparison.jpg)](screenshots/03-comparison.jpg) |
-| RGB, HEX, HSL, HSV, CMYK | Два изображения рядом, синхронное масштабирование |
+| RGB, HEX, HSL, HSV, CMYK | Изображения рядом, синхронное масштабирование |
 
 <p align="center">
   <a href="screenshots/04-compact-window.jpg"><img src="screenshots/04-compact-window.jpg" alt="Компактный оконный просмотр" width="80%"></a><br>
@@ -34,7 +32,14 @@
 | 480 расширений подтверждены практическими тестами публичной сборки | Масштабирование, поворот и отражение |
 | RAW, PSD, HDR, EXR, AVIF, HEIC и другие | Пипетка и палитра HEX / RGB / HSL / HSV / CMYK |
 | PDF, CBZ, GIF, APNG, анимированный WebP | Покадровое управление анимацией |
-| Автоскрытие интерфейса и миниатюры | Сравнение изображений, слайд-шоу, экспорт и печать |
+| Автоскрытие интерфейса и миниатюры, адаптивный кэш | Сравнение до 12 изображений, слайд-шоу, экспорт и печать |
+
+## Что нового в 2.4.4
+
+- Быстрое первое открытие, ускоренное перелистывание и адаптивный кэш.
+- Перетаскивание миниатюр в сравнение, сброс масштаба колёсиком и удаление панели двойным щелчком.
+- Размер установленного приложения отображается в Windows; удалены устаревшие компоненты.
+- Прямое обновление с публичной версии 2.4.0 с сохранением настроек.
 
 ## Установка
 
@@ -50,7 +55,9 @@
 
 ## English
 
-**[Download the Windows x64 online installer](https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.0/VelmaroView-2.4.0-Setup-x64.exe).** First public release of a fast, local-first image and PDF viewer with 480 independently tested file extensions, RAW and professional image formats, animation controls, color sampling, comparison and slideshow features. First installation requires internet access; normal viewing works offline. Ghostscript is not supplied; PDF viewing is unaffected. Future updates are checked within the viewer. See [release notes](https://github.com/1Ponomar/Velmaro-View/releases/latest).
+**[Download the Windows x64 online installer](https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.4/VelmaroView-2.4.4-Setup-x64.exe).** A fast, local-first image and PDF viewer with 480 independently tested file extensions, RAW and professional image formats, animation controls, color sampling, comparison and slideshow features. First installation requires internet access; normal viewing works offline. Ghostscript is not supplied; PDF viewing is unaffected.
+
+Version 2.4.4 adds faster loading, adaptive caching, drag-to-compare, middle-click reset, double-click removal, installed-size reporting and obsolete component cleanup. Future updates are checked within the viewer. See [release notes](https://github.com/1Ponomar/Velmaro-View/releases/latest).
 
 ## Лицензия / License
 
