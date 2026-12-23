@@ -1,40 +1,46 @@
 <p align="center">
   <img src="velmaro-view.png" width="100" alt="Velmaro View logo">
 </p>
-
 <h1 align="center">Velmaro View</h1>
 <p align="center"><b>Быстрый и минималистичный просмотрщик изображений и PDF для Windows</b><br>Fast, minimalist image and PDF viewer for Windows</p>
-<p align="center">
-  <a href="https://github.com/1Ponomar/Velmaro-View/releases"><b>↓ Загрузки / Downloads</b></a> &nbsp;·&nbsp; Windows 10 / 11 x64 &nbsp;·&nbsp; 20 languages
-</p>
+
+<h2 align="center"><a href="https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.0/VelmaroView-2.4.0-Setup-x64.exe">⬇ Скачать Velmaro View 2.4.0 для Windows</a></h2>
+<p align="center">Windows 10 / 11 x64 &nbsp;·&nbsp; 96,28 МБ &nbsp;·&nbsp; 20 languages &nbsp;·&nbsp; Free for personal use<br>
+<a href="https://github.com/1Ponomar/Velmaro-View/releases/latest">Все файлы релиза / Release notes</a></p>
 
 ---
+
+## Установка
+
+1. Нажмите «Скачать» выше и запустите EXE.
+2. Примите условия и установите приложение. Для первой установки требуется интернет: нужные компоненты загружаются напрямую из официальных источников и проверяются по SHA-256.
+3. Готово! После установки обычный просмотр работает без интернета. Обновления доступны прямо в программе.
 
 ## Возможности
 
 | Просмотр | Работа с изображениями |
 |---|---|
-| 486 расширений подтверждены практическими тестами | Масштабирование, поворот и отражение |
-| RAW, PSD, HDR, EXR, AVIF, HEIC и другие | Пипетка и палитра цветов HEX / RGB / HSL / HSV / CMYK |
+| 480 расширений подтверждены практическими тестами публичной сборки | Масштабирование, поворот и отражение |
+| RAW, PSD, HDR, EXR, AVIF, HEIC и другие | Пипетка и палитра HEX / RGB / HSL / HSV / CMYK |
 | PDF, CBZ, GIF, APNG, анимированный WebP | Покадровое управление анимацией |
 | Автоскрытие интерфейса и миниатюры | Сравнение изображений, слайд-шоу, экспорт и печать |
 
-## Обновления
+> Ghostscript не входит в публичную сборку; некоторые файлы EPS, EPI, PS, PS2, PS3, PRN могут не открываться. Просмотр PDF работает независимо. Поддержка отдельных вариантов форматов может отличаться.
 
-[**Открыть страницу релизов →**](https://github.com/1Ponomar/Velmaro-View/releases)
+## Обновления и безопасность
 
-Пакет Update предназначен для уже установленной совместимой версии Velmaro View. Он обновляет приложение, сохраняя декодеры и пользовательские настройки. Версии со встроенным модулем могут проверять обновления через меню настроек.
-
-Манифест обновления защищён цифровой подписью RSA-3072 / SHA-256. Программа проверяет подпись и контрольную сумму перед запуском установщика. Проверка обновлений не отправляет изображения или пути к файлам. Подпись манифеста не является доверенной подписью Windows Authenticode.
-
-> Здесь размещаются пакеты обновления. Полный установщик для новой установки будет опубликован после проверки условий распространения сторонних компонентов.
+- Уже установлена совместимая версия 2.3.99? [Скачать маленькое обновление 2.4.0 (1,63 МБ)](https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.0/VelmaroView-2.4.0-Update-x64.exe).
+- Встроенная проверка новых версий в настройках. Манифесты подписаны RSA-3072 / SHA-256; содержимое проверяется на целостность перед запуском. Проверка обновлений не отправляет изображения или пути к файлам.
+- Подпись манифеста не является доверенной подписью Windows Authenticode.
 
 ## English
 
-Velmaro View is a local-first image and PDF viewer with a clean interface, 486 independently tested file extensions, RAW and professional image formats, animation controls, color sampling, comparison and slideshow features. Update packages are for compatible existing installations and preserve settings and codecs.
+**[Download the Windows x64 online installer](https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.0/VelmaroView-2.4.0-Setup-x64.exe).** A fast, local-first image and PDF viewer with 480 independently tested file extensions, RAW and professional image formats, animation controls, color sampling, comparison and slideshow features. First installation requires internet access; normal viewing works offline. Ghostscript is not supplied; PDF viewing is unaffected. Existing compatible 2.3.99 users can use the small update. See [release notes](https://github.com/1Ponomar/Velmaro-View/releases/latest).
 
 ## Лицензия / License
 
 © 2026 Velmaro View Project · Ponomar
 
-Application source code is not hosted in this repository. Third-party components retain their own licenses.
+Бесплатно для личного некоммерческого использования. Исходный код приложения не размещается в этом репозитории. Сторонние компоненты сохраняют собственные лицензии.
+
+Free for personal, non-commercial use. Application source code is not hosted in this repository. Third-party components retain their own licenses.
