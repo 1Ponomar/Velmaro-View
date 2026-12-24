@@ -2,8 +2,8 @@
   <img src="velmaro-view.png" width="112" alt="Velmaro View logo">
   <h1>Velmaro View</h1>
   <p><b>Фотографии, графика и PDF. Один быстрый, минималистичный просмотрщик.</b><br>One fast, minimalist viewer for photos, graphics and PDF.</p>
-  <h2><a href="https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.7/VelmaroView-2.4.7-Setup-x64.exe">⬇ Скачать Velmaro View 2.4.7 для Windows</a></h2>
-  <p><b>Windows 10 / 11 x64</b> · <b>112,87 МБ</b> · <b>20 языков</b> · Бесплатно для личного использования<br><a href="https://github.com/1Ponomar/Velmaro-View/releases/tag/v2.4.7">Что нового / Changelog</a> · <a href="#форматы-файлов">Форматы / Formats</a> · <a href="#технологии-и-декодеры">Технологии / Technology</a></p>
+  <h2><a href="https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.8/VelmaroView-2.4.8-Setup-x64.exe">⬇ Скачать Velmaro View 2.4.8 для Windows</a></h2>
+  <p><b>Windows 10 / 11 x64</b> · <b>113,09 МБ</b> · <b>20 языков</b> · Бесплатно для личного использования<br><a href="https://github.com/1Ponomar/Velmaro-View/releases/tag/v2.4.8">Что нового / Changelog</a> · <a href="#форматы-файлов">Форматы / Formats</a> · <a href="#технологии-и-декодеры">Технологии / Technology</a></p>
 </div>
 
 <p align="center"><a href="screenshots/01-fullscreen-gallery.jpg"><img src="screenshots/01-fullscreen-gallery.jpg" alt="Velmaro View — полноэкранный просмотр с миниатюрами" width="100%"></a></p>
@@ -16,14 +16,16 @@
 
 Velmaro View создан для быстрого просмотра изображений без тяжёлого каталога и лишних элементов интерфейса. Откройте файл из Проводника, пролистайте соседние изображения, увеличьте детали, сравните несколько вариантов или откройте многостраничный PDF.
 
-## Что нового в 2.4.7 / What's new
+## Что нового в 2.4.8 / What's new
+
+- **2.4.8:** синхронное исчезновение меню и кнопок окна при закрытии, исправление покадрового управления GIF, адаптивный кэш кадров и преобразование без потерь. Повторно проверены все 632 образца: результаты, размеры и контрольные пиксели совпали с 2.4.7.
 
 - **+15 подтверждённых расширений** относительно публичной 2.4.4; возвращён PostScript (Stet), добавлены чертежи HP-GL/CGM и редкие растровые форматы.
 - JPG, TIFF и PSD: исключено лишнее фоновое декодирование под ограничением оперативной памяти. Сохранены приоритет первого файла, качество просмотра и адаптивный кэш до 24 изображений / 512 МиБ.
 - Улучшено время анимации миниатюр при низкой частоте кадров, без изменения оформления, прозрачности и эффектов.
 - Два финальных прогона по **552/552** функциональных проверок; 632 образца в каждой сборке, 44 измеренных открытия при игровой нагрузке; проверено обновление с публичной 2.4.4.
 
-[Полный список изменений 2.4.0–2.4.7 / Full changelog](https://github.com/1Ponomar/Velmaro-View/releases/tag/v2.4.7)
+[Изменения 2.4.8 / Latest changelog](https://github.com/1Ponomar/Velmaro-View/releases/tag/v2.4.8) · [История 2.4.0–2.4.7 / Previous changelog](https://github.com/1Ponomar/Velmaro-View/releases/tag/v2.4.7)
 
 ## Возможности
 
@@ -172,12 +174,12 @@ Velmaro View создан для быстрого просмотра изобр�
 
 ## Размер и системные требования
 
-| Что измерено (публичная версия 2.4.7) | Размер |
+| Что измерено (публичная версия 2.4.8) | Размер |
 |---|---:|
-| EXE онлайн-установщика | **112,87 МБ** (107,64 МиБ) |
+| EXE онлайн-установщика | **113,09 МБ** (107,85 МиБ) |
 | Официальные пакеты, загружаемые при чистой установке | 168,80 МБ |
-| Общий объём первой загрузки | около 281,67 МБ |
-| Установленные файлы (650) | **345,69 МБ** (329,68 МиБ) |
+| Общий объём первой загрузки | около 281,90 МБ |
+| Установленные файлы (650) | **345,87 МБ** (329,84 МиБ) |
 | В том числе .NET и WPF runtime | 179,05 МБ |
 | В том числе Magick.NET и нативный ImageMagick | 27,71 МБ |
 | В том числе Python / OpenImageIO | 47,86 МБ |
@@ -191,30 +193,30 @@ Velmaro View создан для быстрого просмотра изобр�
 
 ## Установка и обновления
 
-1. Скачайте **только** `VelmaroView-2.4.7-Setup-x64.exe` по [ссылке](https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.7/VelmaroView-2.4.7-Setup-x64.exe).
+1. Скачайте **только** `VelmaroView-2.4.8-Setup-x64.exe` по [ссылке](https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.8/VelmaroView-2.4.8-Setup-x64.exe).
 2. Запустите установщик, ознакомьтесь с условиями. Необходимые компоненты загружаются напрямую из официальных источников, проверяются по размеру и SHA-256.
 3. Откройте изображение через Velmaro View. В меню настроек можно проверить новую версию; автоматическая проверка происходит не чаще раза в 12 часов.
-4. Пользователи публичной 2.4.0 и 2.4.4 могут обновиться непосредственно на 2.4.7 с сохранением настроек. Для проверки вручную откройте меню ☰ → «Проверить обновления»; отдельно скачивать `update-v1.json` не нужно.
+4. Пользователи публичной 2.4.0, 2.4.4 и 2.4.7 могут обновиться непосредственно на 2.4.8 с сохранением настроек. Для проверки вручную откройте меню ☰ → «Проверить обновления»; отдельно скачивать `update-v1.json` не нужно.
 
 <details>
 <summary><b>Безопасность, целостность и конфиденциальность</b></summary>
 
 Манифест `update-v1.json` подписан RSA-3072 с SHA-256, а загрузка установщика проверяется перед запуском. Манифест не является доверенной цифровой подписью Windows Authenticode. Сам EXE не имеет такой подписи; Windows или отдельные антивирусы могут предупреждать о незнакомом файле. Скачивайте программу только из официального репозитория и проверяйте SHA-256 в разделе Releases. Проверка обновлений не отправляет изображения или пути к файлам. Первичная установка обращается к официальным поставщикам библиотек по HTTPS. Условия и уведомления о сторонних лицензиях включены в программу.
 
-SHA-256 публичного установщика 2.4.7:
+SHA-256 публичного установщика 2.4.8:
 
 ```
-B42D01230E8FCDCD9388EF4E93DCE5D3C005EA7CB03FCB0DD858569B73047B53
+595DD696A365DA5DE1C37B016A3D90F04FE8BD18C87918111B548A9C39B17712
 ```
 </details>
 
 ## English
 
-**[Download Velmaro View 2.4.7 for Windows x64](https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.7/VelmaroView-2.4.7-Setup-x64.exe)** — freeware for personal, non-commercial use.
+**[Download Velmaro View 2.4.8 for Windows x64](https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.8/VelmaroView-2.4.8-Setup-x64.exe)** — freeware for personal, non-commercial use.
 
 A fast C#/.NET 10 WPF photo and PDF viewer with a minimalist fullscreen and compact interface. The public release has 495 sample-verified extensions (632 test samples, 602 successful openings), 15 static export formats, 20 UI languages, adaptive image caching, animation controls and comparison of up to 12 images. Supports common raster formats, RAW, HDR, layered project previews, SVG and 2D textures. Individual format variants may differ; the public edition uses Stet for supported PostScript files instead of Ghostscript. New CGM, HP-GL, VIT, JPH/JHC, QTIF and additional BM/PNT variants. Optimized speculative caching under memory pressure without changing the existing interface or quality.
 
-The online installer is 112.87 MB, and a clean install downloads about 281.67 MB in total. Installed files occupy approximately 345.69 MB including the bundled .NET runtime. Viewing works offline once installed. Automatic update checks run at most every 12 hours. The built-in updater verifies a signed RSA-3072/SHA-256 manifest; the EXE is not Windows Authenticode signed. See [release notes](https://github.com/1Ponomar/Velmaro-View/releases/latest) and the format/decoder tables above.
+The online installer is 113.09 MB, and a clean install downloads about 281.90 MB in total. Installed files occupy approximately 345.87 MB including the bundled .NET runtime. Viewing works offline once installed. Automatic update checks run at most every 12 hours. The built-in updater verifies a signed RSA-3072/SHA-256 manifest; the EXE is not Windows Authenticode signed. See [release notes](https://github.com/1Ponomar/Velmaro-View/releases/latest) and the format/decoder tables above.
 
 ## Лицензия / License
 
