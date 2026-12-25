@@ -1,20 +1,20 @@
 <div align="center">
   <img src="velmaro-view.png" width="112" alt="Velmaro View logo">
   <h1>Velmaro View</h1>
-  <p><b>Фотографии, графика и PDF. Один быстрый, минималистичный просмотрщик.</b><br>One fast, minimalist viewer for photos, graphics and PDF.</p>
-  <h2><a href="https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.8/VelmaroView-2.4.8-Setup-x64.exe">⬇ Скачать Velmaro View 2.4.8 для Windows</a></h2>
-  <p><b>Windows 10 / 11 x64</b> · <b>113,09 МБ</b> · <b>20 языков</b> · Бесплатно для личного использования<br><a href="https://github.com/1Ponomar/Velmaro-View/releases/tag/v2.4.8">Что нового / Changelog</a> · <a href="#форматы-файлов">Форматы / Formats</a> · <a href="#технологии-и-декодеры">Технологии / Technology</a></p>
+  <p><b>Фотографии, графика, PDF и электронные книги. Один быстрый, минималистичный просмотрщик.</b><br>One fast, minimalist viewer for photos, graphics, PDF and ebooks.</p>
+  <h2><a href="https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.9/VelmaroView-2.4.9-Setup-x64.exe">⬇ Скачать Velmaro View 2.4.9 (r3) для Windows</a></h2>
+  <p><b>Windows 10 / 11 x64</b> · <b>115,55 МБ</b> · <b>20 языков</b> · Бесплатно для личного использования<br><a href="https://github.com/1Ponomar/Velmaro-View/releases/tag/v2.4.9">Что нового / Changelog</a> · <a href="#форматы-файлов">Форматы / Formats</a> · <a href="#технологии-и-декодеры">Технологии / Technology</a></p>
 </div>
 
 ## Обзор / At a glance
 
-| 495 | 15 | 12 | 20 |
+| 528 | 15 | 12 | 20 |
 |:---:|:---:|:---:|:---:|
 | Расширений подтверждены на образцах | Форматов экспорта | Изображений в сравнении | Языков интерфейса |
 
-Velmaro View создан для быстрого просмотра изображений без тяжёлого каталога и лишних элементов интерфейса. Откройте файл из Проводника, пролистайте соседние изображения, увеличьте детали, сравните несколько вариантов или откройте многостраничный PDF.
+Velmaro View создан для быстрого просмотра изображений без тяжёлого каталога и лишних элементов интерфейса. Откройте файл из Проводника, пролистайте соседние изображения, увеличьте детали, сравните несколько вариантов или откройте PDF, электронную книгу или архив комиксов.
 
-**Главные инструменты:** быстрый просмотр фото, RAW и PDF · GIF с покадровым управлением · сравнение до 12 изображений · пипетка и история цветов · экспорт, поворот и отражение.
+**Главные инструменты:** быстрый просмотр фото, RAW, PDF и книг · GIF с покадровым управлением · сравнение до 12 изображений · пипетка и история цветов · экспорт, поворот и отражение.
 
 ## Интерфейс в действии / Live interface
 
@@ -57,16 +57,17 @@ Velmaro View создан для быстрого просмотра изобр�
 
 <table><tr><td align="center"><a href="screenshots/live-pdf-248.jpg"><img src="screenshots/live-pdf-248.jpg" width="320" alt="Реальный компактный просмотр PDF, страница 28 из 217"></a></td><td><b>Книги, рисунки и документы.</b><br><br>Непрерывная прокрутка страниц, переход по номеру, масштабирование, восстановление позиции чтения, печать и экспорт отдельных страниц.<br><br>На снимке: <i>Constructive Anatomy</i>, George B. Bridgman (1920), страница 28.</td></tr></table>
 
-## Что нового в 2.4.8 / What's new
+## Что нового в 2.4.9 (r3) / What's new
 
-- **2.4.8:** синхронное исчезновение меню и кнопок окна при закрытии, исправление покадрового управления GIF, адаптивный кэш кадров и преобразование без потерь. Повторно проверены все 632 образца: результаты, размеры и контрольные пиксели совпали с 2.4.7.
+- **33 новых подтверждённых расширения:** книги (EPUB, FB2, MOBI, AZW3 и другие), сканированные документы (DjVu), архивы комиксов (CBR, CB7, CBT, CBC), XPS/OXPS, OFD, CHM, Markdown и текстовые форматы.
+- Документы загружаются постранично: ускорена подготовка первых и выбранных страниц, дальнейшие подгружаются по мере чтения. Исправлено мерцание PDF и скачки при первом отображении.
+- Свободное перемещение документов мышью, Ctrl+колёсико для приближения, Ctrl+нажатие колёсика для восстановления исходного масштаба. Позиция чтения сохраняется при смене режима окна.
+- Единый стиль полос прокрутки, приглушённые верхние кнопки с подсветкой при наведении, увеличенные области боковых стрелок. В полноэкранном зуме скрывается верхний интерфейс; номер страницы исчезает вместе с миниатюрами.
+- Delete перемещает открытый оригинал в корзину Windows, если восстановление возможно, и переключается на соседний файл.
+- Обновление показывает реальный этап загрузки полной версии и проверяет пакет в фоне. Улучшен откат установки при ошибке.
+- **2760/2760** функциональных проверок (пять полных циклов), 632 прежних образца, 95/95 книжных проверок на публичной сборке. Изолированное обновление 2.4.8: 22/22, проверены все 688 установленных файлов.
 
-- **+15 подтверждённых расширений** относительно публичной 2.4.4; возвращён PostScript (Stet), добавлены чертежи HP-GL/CGM и редкие растровые форматы.
-- JPG, TIFF и PSD: исключено лишнее фоновое декодирование под ограничением оперативной памяти. Сохранены приоритет первого файла, качество просмотра и адаптивный кэш до 24 изображений / 512 МиБ.
-- Улучшено время анимации миниатюр при низкой частоте кадров, без изменения оформления, прозрачности и эффектов.
-- Два финальных прогона по **552/552** функциональных проверок; 632 образца в каждой сборке, 44 измеренных открытия при игровой нагрузке; проверено обновление с публичной 2.4.4.
-
-[Изменения 2.4.8 / Latest changelog](https://github.com/1Ponomar/Velmaro-View/releases/tag/v2.4.8) · [История 2.4.0–2.4.7 / Previous changelog](https://github.com/1Ponomar/Velmaro-View/releases/tag/v2.4.7)
+[Полный список изменений / Release notes](https://github.com/1Ponomar/Velmaro-View/releases/tag/v2.4.9) · [2.4.8](https://github.com/1Ponomar/Velmaro-View/releases/tag/v2.4.8) · [История 2.4.0–2.4.7 / Previous changelog](https://github.com/1Ponomar/Velmaro-View/releases/tag/v2.4.7)
 
 ## Возможности
 
@@ -75,15 +76,15 @@ Velmaro View создан для быстрого просмотра изобр�
 | Полноэкранный и компактный режимы, свободное масштабирование | Копирование изображения, поворот, отражение |
 | Автоскрытие интерфейса, метаданные, лента миниатюр | Сохранение статичных изображений и страниц PDF в 15 форматах |
 | GIF, APNG и анимированный WebP; управление воспроизведением | Покадровая навигация и экспорт кадров GIF (для поддерживаемых анимаций) |
-| Непрерывный просмотр PDF, автопрокрутка, восстановление позиции чтения | Поиск в PDF через системный Microsoft Edge WebView2 Runtime, экспорт страниц, печать |
-| Слайд-шоу с автоскрытием интерфейса, CBZ | Пипетка: HEX, RGB, HSL, HSV, CMYK и история цветов |
+| Непрерывный просмотр PDF и книг, постраничная подгрузка, масштабирование и свободное перемещение | Поиск в PDF через системный Microsoft Edge WebView2 Runtime, экспорт страниц, печать |
+| Слайд-шоу с автоскрытием интерфейса, архивы комиксов | Пипетка: HEX, RGB, HSL, HSV, CMYK и история цветов |
 | Адаптивный кэш изображений и приоритет первого открытия | Сравнение до 12 изображений с синхронным масштабированием |
 
-**Горячие клавиши:** `F11` — полноэкранный режим · `←` / `→` — навигация · `R` — поворот · `H` — отражение · `I` — пипетка · `Ctrl+C` — копирование · `Esc` — выход или завершение активного режима.
+**Горячие клавиши:** `F11` — полноэкранный режим · `←` / `→` — навигация · `R` — поворот · `H` — отражение · `I` — пипетка · `Ctrl+C` — копирование · `Ctrl` + колёсико — масштаб документов · `Ctrl` + нажатие колёсика — исходный масштаб · `Delete` — в корзину (если доступно) · `Esc` — выход или завершение активного режима.
 
 ## Форматы файлов
 
-Публичная сборка проверена на **632 образцах**: 602 образца успешно открыты, что подтверждает **495 различных расширений** (+15 относительно публичной 2.4.4). Всего программа распознаёт 638 расширений. Не все варианты одного расширения одинаковы: например, RAW зависит от камеры, а проекты графических редакторов могут требовать сохранённое композитное изображение или встроенное превью.
+**528 различных расширений подтверждены на образцах** (+33 к 2.4.8). В проверенном корпусе прежних форматов — 632 образца, 602 успешных открытия; дополнительные книжные маршруты проверены отдельно. Не все варианты одного расширения одинаковы: например, RAW зависит от камеры, а проекты графических редакторов могут требовать сохранённое композитное изображение или встроенное превью.
 
 | Категория | Примеры подтверждённых расширений |
 |---|---|
@@ -95,13 +96,16 @@ Velmaro View создан для быстрого просмотра изобр�
 | Вектор и иконки | SVG, SVGZ, WMF, EMF, ICO, CUR, ICNS, ICL |
 | HDR и профессиональные форматы | EXR, HDR, DPX, CIN, FITS, DICOM/DCM, NITF, RLA, RPF |
 | Текстуры | DDS, KTX, KTX2, ASTC, Basis, PVR, VTF, BLP, TEX, TX (2D-превью поддерживаемых вариантов) |
-| Документы | PDF, CBZ (архивы комиксов) |
+| Документы | PDF, DJVU, DJV, XPS, OXPS, OFD, CHM |
+| Электронные книги | EPUB, KEPUB, FB2, FB2.ZIP, FBZ, MOBI, AZW, AZW3, PDB, PRC, TCR, PML, RB, SNB, LIT, LRF |
+| Комиксы и артбуки | CBZ, CBR, CB7, CBT, CBC |
+| Текст и книжные архивы | RTF, TXT, OEB, OEBZIP, PMLZ, TXTZ, HTMLZ, MD, MARKDOWN |
 | PostScript и чертежи | EPS, EPI, PS, PS2, PS3, PRN (PostScript / HP-GL), CGM, HP, HPG, HPGL, PLT — проверенные варианты |
 | Новые и расширенные растры | JPH, JHC (HTJ2K), QTIF (Photo CD), VIT, дополнительные разновидности BM и PNT |
 | Исторические и редкие растры | AMI, IFF, ILBM, KOA, TIL, NPM, PIC, PICT, MTV и многие другие |
 
 <details>
-<summary><b>Полный список 495 подтверждённых расширений / All verified extensions</b></summary>
+<summary><b>Полный список 528 подтверждённых расширений / All verified extensions</b></summary>
 
 | Буква | Расширения |
 |---|---|
@@ -111,36 +115,36 @@ Velmaro View создан для быстрого просмотра изобр�
 | 7 | `.73i` |
 | 8 | `.82i`, `.83i`, `.85i`, `.86i` |
 | 9 | `.92i` |
-| A | `.a64`, `.ace`, `.acorn`, `.acr`, `.af`, `.afdesign`, `.afl`, `.afphoto`, `.afx`, `.ai`, `.alias`, `.als`, `.ami`, `.ani`, `.apng`, `.art`, `.arw`, `.ase`, `.aseprite`, `.astc`, `.atk`, `.avif`, `.avs` |
+| A | `.a64`, `.ace`, `.acorn`, `.acr`, `.af`, `.afdesign`, `.afl`, `.afphoto`, `.afx`, `.ai`, `.alias`, `.als`, `.ami`, `.ani`, `.apng`, `.art`, `.arw`, `.ase`, `.aseprite`, `.astc`, `.atk`, `.avif`, `.avs`, `.azw`, `.azw3` |
 | B | `.b16`, `.b3d`, `.basis`, `.bfl`, `.bfli`, `.bfx`, `.bga`, `.bld`, `.blk`, `.blp`, `.bm`, `.bmf`, `.bmg`, `.bmp`, `.bob`, `.bpx`, `.brk`, `.brt`, `.bs`, `.btn`, `.bw` |
-| C | `.cad`, `.cal`, `.cals`, `.cam`, `.cap`, `.cat`, `.cbm`, `.cbz`, `.cdr`, `.cdu`, `.ce1`, `.ce2`, `.cel`, `.cgm`, `.ch`, `.cin`, `.cit`, `.clip`, `.clp`, `.cmp`, `.cmu`, `.cmx`, `.cpi`, `.cpt`, `.cr2`, `.cr3`, `.crg`, `.crw`, `.ct`, `.cur`, `.cursor`, `.cut` |
-| D | `.dc3`, `.dcm`, `.dcr`, `.dcs`, `.dcx`, `.dd`, `.dds`, `.dib`, `.dic`, `.dicom`, `.dis`, `.dng`, `.dol`, `.doo`, `.dpx`, `.drz` |
-| E | `.ecc`, `.eip`, `.emf`, `.emz`, `.epa`, `.epi`, `.eps`, `.ept`, `.erf`, `.esm`, `.exr` |
-| F | `.fac`, `.face`, `.farbfeld`, `.fax`, `.fbm`, `.ff`, `.fff`, `.fig`, `.fit`, `.fits`, `.flc`, `.fli`, `.flp`, `.fmf`, `.fp2`, `.fpg`, `.fpr`, `.fpt`, `.fre`, `.fsh`, `.fts`, `.fun`, `.fxm`, `.fxr`, `.fxs` |
+| C | `.cad`, `.cal`, `.cals`, `.cam`, `.cap`, `.cat`, `.cb7`, `.cbc`, `.cbm`, `.cbr`, `.cbt`, `.cbz`, `.cdr`, `.cdu`, `.ce1`, `.ce2`, `.cel`, `.cgm`, `.ch`, `.chm`, `.cin`, `.cit`, `.clip`, `.clp`, `.cmp`, `.cmu`, `.cmx`, `.cpi`, `.cpt`, `.cr2`, `.cr3`, `.crg`, `.crw`, `.ct`, `.cur`, `.cursor`, `.cut` |
+| D | `.dc3`, `.dcm`, `.dcr`, `.dcs`, `.dcx`, `.dd`, `.dds`, `.dib`, `.dic`, `.dicom`, `.dis`, `.djv`, `.djvu`, `.dng`, `.dol`, `.doo`, `.dpx`, `.drz` |
+| E | `.ecc`, `.eip`, `.emf`, `.emz`, `.epa`, `.epi`, `.eps`, `.ept`, `.epub`, `.erf`, `.esm`, `.exr` |
+| F | `.fac`, `.face`, `.farbfeld`, `.fax`, `.fb2`, `.fbm`, `.fbz`, `.ff`, `.fff`, `.fig`, `.fit`, `.fits`, `.flc`, `.fli`, `.flp`, `.fmf`, `.fp2`, `.fpg`, `.fpr`, `.fpt`, `.fre`, `.fsh`, `.fts`, `.fun`, `.fxm`, `.fxr`, `.fxs` |
 | G | `.g3`, `.g3n`, `.g4`, `.gaf`, `.gb`, `.gbr`, `.geo`, `.gg`, `.gif`, `.giff`, `.gig`, `.gih`, `.gp4`, `.gpr`, `.grb`, `.grey`, `.gro`, `.gry`, `.gun` |
-| H | `.hbm`, `.hdp`, `.hdr`, `.hdri`, `.hed`, `.heic`, `.heif`, `.hgl`, `.hif`, `.hir`, `.hp`, `.hpg`, `.hpgl`, `.hpi`, `.hr`, `.hru`, `.hrz` |
+| H | `.hbm`, `.hdp`, `.hdr`, `.hdri`, `.hed`, `.heic`, `.heif`, `.hgl`, `.hif`, `.hir`, `.hp`, `.hpg`, `.hpgl`, `.hpi`, `.hr`, `.hru`, `.hrz`, `.htmlz` |
 | I | `.ibg`, `.icb`, `.icl`, `.icn`, `.icns`, `.ico`, `.icon`, `.iff`, `.ifl`, `.iim`, `.iimg`, `.iiq`, `.ilbm`, `.im`, `.img`, `.indd`, `.indt`, `.info`, `.ipg`, `.iph`, `.ipt`, `.iris`, `.ish`, `.ism`, `.itg`, `.ivb` |
 | J | `.j`, `.j2c`, `.j2k`, `.j6i`, `.jbf`, `.jfi`, `.jfif`, `.jhc`, `.jif`, `.jig`, `.jj`, `.jls`, `.jng`, `.jp2`, `.jpc`, `.jpe`, `.jpeg`, `.jpf`, `.jpg`, `.jph`, `.jps`, `.jpx`, `.jxl`, `.jxr` |
-| K | `.k25`, `.kdc`, `.kfx`, `.koa`, `.kps`, `.kqp`, `.kra`, `.ktx`, `.ktx2` |
-| L | `.lbm`, `.lff`, `.lif`, `.lss`, `.lvp`, `.lwi` |
-| M | `.m8`, `.mac`, `.macp`, `.mag`, `.map`, `.mbfavs`, `.mbfs`, `.mbm`, `.mdc`, `.mdl`, `.mef`, `.mgr`, `.mif`, `.miff`, `.mil`, `.mng`, `.mos`, `.mpnt`, `.mpo`, `.mrf`, `.mrw`, `.msp`, `.mtv` |
+| K | `.k25`, `.kdc`, `.kepub`, `.kfx`, `.koa`, `.kps`, `.kqp`, `.kra`, `.ktx`, `.ktx2` |
+| L | `.lbm`, `.lff`, `.lif`, `.lit`, `.lrf`, `.lss`, `.lvp`, `.lwi` |
+| M | `.m8`, `.mac`, `.macp`, `.mag`, `.map`, `.markdown`, `.mbfavs`, `.mbfs`, `.mbm`, `.md`, `.mdc`, `.mdl`, `.mef`, `.mgr`, `.mif`, `.miff`, `.mil`, `.mng`, `.mobi`, `.mos`, `.mpnt`, `.mpo`, `.mrf`, `.mrw`, `.msp`, `.mtv` |
 | N | `.nct`, `.nef`, `.neo`, `.ngg`, `.nitf`, `.nlm`, `.nol`, `.npm`, `.nrw` |
-| O | `.ocp`, `.ora`, `.orf`, `.otb` |
-| P | `.p`, `.p64`, `.p7`, `.pac`, `.palm`, `.pam`, `.pan`, `.pat`, `.pbm`, `.pc1`, `.pc2`, `.pc3`, `.pcc`, `.pcd`, `.pcp`, `.pct`, `.pcx`, `.pd`, `.pdb`, `.pdd`, `.pdf`, `.pdn`, `.pds`, `.pe4`, `.pef`, `.pfm`, `.pg`, `.pgc`, `.pgf`, `.pgm`, `.pgx`, `.php`, `.pi`, `.pi1`, `.pi2`, `.pi3`, `.pic`, `.picio`, `.pict`, `.pict2`, `.pix`, `.pixar`, `.plt`, `.pm`, `.pmg`, `.pmp`, `.png`, `.pnm`, `.pnt`, `.pntg`, `.ppm`, `.ppma`, `.ppp`, `.pps`, `.pr`, `.prn`, `.ps`, `.ps2`, `.ps3`, `.psb`, `.psd`, `.psf`, `.psp`, `.pspbrush`, `.pspframe`, `.pspimage`, `.pspmask`, `.psptube`, `.pst`, `.ptx`, `.pvr`, `.pxa`, `.pxr`, `.pzl` |
+| O | `.ocp`, `.oeb`, `.oebzip`, `.ofd`, `.ora`, `.orf`, `.otb`, `.oxps` |
+| P | `.p`, `.p64`, `.p7`, `.pac`, `.palm`, `.pam`, `.pan`, `.pat`, `.pbm`, `.pc1`, `.pc2`, `.pc3`, `.pcc`, `.pcd`, `.pcp`, `.pct`, `.pcx`, `.pd`, `.pdb`, `.pdd`, `.pdf`, `.pdn`, `.pds`, `.pe4`, `.pef`, `.pfm`, `.pg`, `.pgc`, `.pgf`, `.pgm`, `.pgx`, `.php`, `.pi`, `.pi1`, `.pi2`, `.pi3`, `.pic`, `.picio`, `.pict`, `.pict2`, `.pix`, `.pixar`, `.plt`, `.pm`, `.pmg`, `.pml`, `.pmlz`, `.pmp`, `.png`, `.pnm`, `.pnt`, `.pntg`, `.ppm`, `.ppma`, `.ppp`, `.pps`, `.pr`, `.prc`, `.prn`, `.ps`, `.ps2`, `.ps3`, `.psb`, `.psd`, `.psf`, `.psp`, `.pspbrush`, `.pspframe`, `.pspimage`, `.pspmask`, `.psptube`, `.pst`, `.ptx`, `.pvr`, `.pxa`, `.pxr`, `.pzl` |
 | Q | `.qdv`, `.qoi`, `.qrt`, `.qti`, `.qtif`, `.qtl` |
-| R | `.rad`, `.raf`, `.ras`, `.rast`, `.raw`, `.rgb`, `.rgba`, `.rgh`, `.rix`, `.rl4`, `.rl8`, `.rla`, `.rlb`, `.rle`, `.rp`, `.rpbm`, `.rpf`, `.rpgm`, `.rpm`, `.rpnm`, `.rppm`, `.rs`, `.rsb`, `.rw1`, `.rw2`, `.rwl` |
-| S | `.sai`, `.sai2`, `.sar`, `.sc2`, `.sci`, `.scr`, `.sct`, `.scx`, `.sd0`, `.sd1`, `.sd2`, `.sdg`, `.sdt`, `.sfw`, `.sgi`, `.si`, `.sir`, `.six`, `.sixel`, `.sketch`, `.skf`, `.skp`, `.sna`, `.spc`, `.sps`, `.spu`, `.sr`, `.sr2`, `.srf`, `.srw`, `.ssp`, `.st4`, `.st5`, `.st6`, `.st7`, `.st8`, `.sti`, `.stx`, `.sul`, `.sun`, `.suniff`, `.svg`, `.svgz`, `.syj`, `.syn`, `.synu`, `.sys` |
-| T | `.t1`, `.t2`, `.taac`, `.tap`, `.targa`, `.tdi`, `.tex`, `.tga`, `.tif`, `.tiff`, `.til`, `.tim`, `.tm2`, `.tn1`, `.tn2`, `.tn3`, `.tny`, `.trp`, `.tsk`, `.tub`, `.tx` |
+| R | `.rad`, `.raf`, `.ras`, `.rast`, `.raw`, `.rb`, `.rgb`, `.rgba`, `.rgh`, `.rix`, `.rl4`, `.rl8`, `.rla`, `.rlb`, `.rle`, `.rp`, `.rpbm`, `.rpf`, `.rpgm`, `.rpm`, `.rpnm`, `.rppm`, `.rs`, `.rsb`, `.rtf`, `.rw1`, `.rw2`, `.rwl` |
+| S | `.sai`, `.sai2`, `.sar`, `.sc2`, `.sci`, `.scr`, `.sct`, `.scx`, `.sd0`, `.sd1`, `.sd2`, `.sdg`, `.sdt`, `.sfw`, `.sgi`, `.si`, `.sir`, `.six`, `.sixel`, `.sketch`, `.skf`, `.skp`, `.sna`, `.snb`, `.spc`, `.sps`, `.spu`, `.sr`, `.sr2`, `.srf`, `.srw`, `.ssp`, `.st4`, `.st5`, `.st6`, `.st7`, `.st8`, `.sti`, `.stx`, `.sul`, `.sun`, `.suniff`, `.svg`, `.svgz`, `.syj`, `.syn`, `.synu`, `.sys` |
+| T | `.t1`, `.t2`, `.taac`, `.tap`, `.targa`, `.tcr`, `.tdi`, `.tex`, `.tga`, `.tif`, `.tiff`, `.til`, `.tim`, `.tm2`, `.tn1`, `.tn2`, `.tn3`, `.tny`, `.trp`, `.tsk`, `.tub`, `.tx`, `.txt`, `.txtz` |
 | U | `.urt`, `.uyvy` |
 | V | `.v`, `.vda`, `.vff`, `.vfx`, `.vga`, `.vi`, `.vic`, `.vicar`, `.vid`, `.vif`, `.viff`, `.vips`, `.vit`, `.vob`, `.vst`, `.vtf` |
 | W | `.wad`, `.wal`, `.wap`, `.wb1`, `.wbc`, `.wbm`, `.wbmp`, `.wdp`, `.webp`, `.wmf`, `.wmz`, `.wpg`, `.wzl` |
-| X | `.x`, `.x11`, `.x3f`, `.xar`, `.xbm`, `.xcf`, `.xpm`, `.xv`, `.xwd`, `.xyz` |
+| X | `.x`, `.x11`, `.x3f`, `.xar`, `.xbm`, `.xcf`, `.xpm`, `.xps`, `.xv`, `.xwd`, `.xyz` |
 | Y | `.yuv` |
 | Z | `.zbr`, `.zmf` |
 
 </details>
 
-**Важно:** это список успешно открытых образцов, а не утверждение о поддержке каждой разновидности контейнера. Одни расширения могут иметь несколько несовместимых значений (например, `.skp` или `.hgl`). В текущем корпусе 30 неуспешных образцов, 14 расширений с одними неуспешными образцами и 129 без достоверного образца. Ghostscript не входит в публичную сборку; поддерживаемые EPS, EPI, PS, PS2, PS3 и PostScript-содержимое PRN обрабатывает Stet. PDF работает независимо.
+**Важно:** это список успешно открытых образцов, а не утверждение о поддержке каждой разновидности контейнера. Одни расширения могут иметь несколько несовместимых значений (например, `.skp` или `.hgl`). В прежнем корпусе 30 ожидаемых отказов. Книги с DRM и неподдерживаемые разновидности не открываются. FB2.ZIP является составным именем файла; PDB имеет новый книжный маршрут. CBC поддерживает коллекции CBZ; Markdown отображает проверенные локальные изображения без сетевых обращений. Переупорядочиваемые книжные форматы могут отличаться от оригинального оформления. Ghostscript не входит в публичную сборку; поддерживаемые EPS, EPI, PS, PS2, PS3 и PostScript-содержимое PRN обрабатывает Stet. PDF работает независимо.
 
 ### Экспорт — 15 форматов
 
@@ -158,9 +162,13 @@ Velmaro View создан для быстрого просмотра изобр�
 | ImageMagick / Magick.NET 15.1.2 | Многоформатное декодирование, конвертация, цвет и прозрачность | 27,71 МБ |
 | SkiaSharp 4.151.1 | Ускоренный выборочный путь для статического WebP; графическая обработка | 12,80 МБ |
 | Svg.Skia 5.2.5 / HarfBuzzSharp | Отрисовка SVG/SVGZ, включая текст | 5,68 МБ |
-| Собственные обработчики Velmaro | Быстрый сохранённый композит некоторых PSD, RAW-превью, HP-GL и CGM, редкие растры и оптимизация передачи пикселей | 0,85 МБ (основная DLL) |
+| Собственные обработчики Velmaro | Быстрый сохранённый композит некоторых PSD, RAW-превью, HP-GL и CGM, редкие растры и оптимизация передачи пикселей | 0,97 МБ (основная DLL) |
 | Stet 0.13.0 | Поддерживаемые PostScript и EPS без Ghostscript | 27,18 МБ |
 | Windows.Data.Pdf / WinRT | Просмотр и рендеринг PDF; отдельный WebView2 для поиска | WinRT SDK 25,46 МБ + WebView2 SDK 0,94 МБ |
+| Eruditio (локальный адаптер) | Книжные форматы AZW3, LIT, LRF, PML, RB, SNB, текст и EPUB-представление | 2,52 МБ (исполняемый файл) |
+| djvu-rs 0.46.0 | Постраничное декодирование DjVu | 2,35 МБ (модуль) |
+| OFDRW Viewer Engine 0.3.2 / WebView2 | Локальная отрисовка OFD; движок скачивается из официального релиза | 0,82 МБ (движок и адаптер) |
+| Windows XPS Object Model / ITSS | Нативная обработка XPS/OXPS и CHM | Системные службы |
 | XamlAnimatedGif | Ограниченное потоковое воспроизведение GIF и управление анимацией | 0,10 МБ |
 | OpenImageIO 3.2.3 / Python 3.13 | Специализированные профессиональные растры и резервная обработка | 47,86 МБ |
 | NConvert (XnSoft) | Резервный декодер редких форматов; официальный пакет с отдельным согласием на лицензию | 10,39 МБ (архив) |
@@ -172,7 +180,7 @@ Velmaro View создан для быстрого просмотра изобр�
 
 ### Скорость и память
 
-- Выбранный файл получает приоритет над миниатюрами и фоновыми задачами.
+- Выбранный файл получает приоритет над миниатюрами и фоновыми задачами. Для многостраничных документов приоритет получают видимые страницы; кэш ограничен, остальные страницы подгружаются по мере просмотра.
 - Предзагрузка соседних изображений после отрисовки текущего кадра, отмена устаревших задач.
 - Адаптивный кэш обычных статических изображений до 512 МиБ и до 24 записей (в зависимости от памяти); сокращается при нехватке RAM.
 - Под нагрузкой предварительное декодирование PSD, JPEG и TIFF пропускается, если полноразмерный кадр не помещается в текущий бюджет кэша. Выбранный файл продолжает открываться в полном качестве.
@@ -180,12 +188,12 @@ Velmaro View создан для быстрого просмотра изобр�
 
 ## Размер и системные требования
 
-| Что измерено (публичная версия 2.4.8) | Размер |
+| Что измерено (публичная версия 2.4.9) | Размер |
 |---|---:|
-| EXE онлайн-установщика | **113,09 МБ** (107,85 МиБ) |
-| Официальные пакеты, загружаемые при чистой установке | 168,80 МБ |
-| Общий объём первой загрузки | около 281,90 МБ |
-| Установленные файлы (650) | **345,87 МБ** (329,84 МиБ) |
+| EXE онлайн-установщика | **115,55 МБ** (110,20 МиБ) |
+| Семь официальных пакетов, загружаемых при чистой установке | 170,70 МБ |
+| Общий объём первой загрузки | около 286,25 МБ |
+| Установленные файлы (688) | **355,23 МБ** (338,78 МиБ) |
 | В том числе .NET и WPF runtime | 179,05 МБ |
 | В том числе Magick.NET и нативный ImageMagick | 27,71 МБ |
 | В том числе Python / OpenImageIO | 47,86 МБ |
@@ -195,34 +203,34 @@ Velmaro View создан для быстрого просмотра изобр�
 - Windows 10 или Windows 11, x64.
 - Установка для текущего пользователя, не меняет приложения по умолчанию автоматически.
 - Интернет для первой установки и проверки обновлений. Просмотр локальных файлов после установки работает офлайн.
-- Системный Microsoft Edge WebView2 Runtime нужен только для дополнительного поиска в PDF.
+- Системный Microsoft Edge WebView2 Runtime используется для поиска в PDF и отображения OFD.
 
 ## Установка и обновления
 
-1. Скачайте **только** `VelmaroView-2.4.8-Setup-x64.exe` по [ссылке](https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.8/VelmaroView-2.4.8-Setup-x64.exe).
+1. Скачайте **только** `VelmaroView-2.4.9-Setup-x64.exe` по [ссылке](https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.9/VelmaroView-2.4.9-Setup-x64.exe).
 2. Запустите установщик, ознакомьтесь с условиями. Необходимые компоненты загружаются напрямую из официальных источников, проверяются по размеру и SHA-256.
 3. Откройте изображение через Velmaro View. В меню настроек можно проверить новую версию; автоматическая проверка происходит не чаще раза в 12 часов.
-4. Пользователи публичной 2.4.0, 2.4.4 и 2.4.7 могут обновиться непосредственно на 2.4.8 с сохранением настроек. Для проверки вручную откройте меню ☰ → «Проверить обновления»; отдельно скачивать `update-v1.json` не нужно.
+4. Пользователи прежних публичных версий (включая 2.4.8) могут обновиться непосредственно на 2.4.9 с сохранением настроек. Для проверки вручную откройте меню ☰ → «Проверить обновления»; отдельно скачивать `update-v1.json` не нужно.
 
 <details>
 <summary><b>Безопасность, целостность и конфиденциальность</b></summary>
 
 Манифест `update-v1.json` подписан RSA-3072 с SHA-256, а загрузка установщика проверяется перед запуском. Манифест не является доверенной цифровой подписью Windows Authenticode. Сам EXE не имеет такой подписи; Windows или отдельные антивирусы могут предупреждать о незнакомом файле. Скачивайте программу только из официального репозитория и проверяйте SHA-256 в разделе Releases. Проверка обновлений не отправляет изображения или пути к файлам. Первичная установка обращается к официальным поставщикам библиотек по HTTPS. Условия и уведомления о сторонних лицензиях включены в программу.
 
-SHA-256 публичного установщика 2.4.8:
+SHA-256 публичного установщика 2.4.9:
 
 ```
-595DD696A365DA5DE1C37B016A3D90F04FE8BD18C87918111B548A9C39B17712
+48C59D5786FE45FFE56BF19E0A42619BA022381CE5AA369DAD3FCBF73AC25246
 ```
 </details>
 
 ## English
 
-**[Download Velmaro View 2.4.8 for Windows x64](https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.8/VelmaroView-2.4.8-Setup-x64.exe)** — freeware for personal, non-commercial use.
+**[Download Velmaro View 2.4.9 (r3) for Windows x64](https://github.com/1Ponomar/Velmaro-View/releases/download/v2.4.9/VelmaroView-2.4.9-Setup-x64.exe)** — freeware for personal, non-commercial use.
 
-A fast C#/.NET 10 WPF photo and PDF viewer with a minimalist fullscreen and compact interface. The public release has 495 sample-verified extensions (632 test samples, 602 successful openings), 15 static export formats, 20 UI languages, adaptive image caching, animation controls and comparison of up to 12 images. Supports common raster formats, RAW, HDR, layered project previews, SVG and 2D textures. Individual format variants may differ; the public edition uses Stet for supported PostScript files instead of Ghostscript. New CGM, HP-GL, VIT, JPH/JHC, QTIF and additional BM/PNT variants. Optimized speculative caching under memory pressure without changing the existing interface or quality.
+A fast C#/.NET 10 WPF photo, PDF and ebook viewer with a minimalist fullscreen and compact interface. The release has 528 sample-verified extensions (+33 vs 2.4.8), 15 static export formats, 20 UI languages, adaptive image caching, animation controls and comparison of up to 12 images. Supports common raster formats, RAW, HDR, layered project previews, SVG and 2D textures. Individual format variants may differ; the public edition uses Stet for supported PostScript files instead of Ghostscript. New CGM, HP-GL, VIT, JPH/JHC, QTIF and additional BM/PNT variants. Optimized speculative caching under memory pressure without changing the existing image quality. New ebook and comic support, prioritised document pages, fixed PDF zoom flicker, Ctrl + middle-click zoom reset, synchronized auto-hide and safe Recycle Bin deletion.
 
-The online installer is 113.09 MB, and a clean install downloads about 281.90 MB in total. Installed files occupy approximately 345.87 MB including the bundled .NET runtime. Viewing works offline once installed. Automatic update checks run at most every 12 hours. The built-in updater verifies a signed RSA-3072/SHA-256 manifest; the EXE is not Windows Authenticode signed. See [release notes](https://github.com/1Ponomar/Velmaro-View/releases/latest) and the format/decoder tables above.
+The online installer is 115.55 MB, and a clean install downloads about 286.25 MB in total from official sources. Installed files occupy approximately 355.23 MB including the bundled .NET runtime. Viewing works offline once installed. Automatic update checks run at most every 12 hours. The built-in updater verifies a signed RSA-3072/SHA-256 manifest; the EXE is not Windows Authenticode signed. See [release notes](https://github.com/1Ponomar/Velmaro-View/releases/latest) and the format/decoder tables above.
 
 ## Лицензия / License
 
