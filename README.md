@@ -4,10 +4,10 @@
   <p><b>Быстрый просмотр без лишнего интерфейса.</b><br>Фото, графика, PDF, документы и электронные книги.<br>Fast, minimalist viewing for photos, graphics, PDF, documents and ebooks.</p>
   <h2><a href="https://github.com/1Ponomar/Velmaro-View/releases/download/v2.5.0/VelmaroView-2.5.0-Setup-x64.exe">⬇ Скачать Velmaro View 2.5.0 для Windows</a></h2>
   <p><b>Windows 10 / 11 x64</b> · <b>114,74 МБ</b> · <b>44 языка</b> · Бесплатно для личного некоммерческого использования<br><a href="https://github.com/1Ponomar/Velmaro-View/releases/tag/v2.5.0">Что нового / Changelog</a> · <a href="#форматы-файлов">Форматы / Formats</a> · <a href="#установка-и-обновления">Установка / Install</a> · <a href="#english">English</a></p>
-  <a href="screenshots/live-navigation-250.jpg"><img src="screenshots/live-navigation-250.jpg" width="880" alt="Velmaro View 2.5.0: чёткое изображение, название файла, стрелки и плавная лента миниатюр"></a>
+  <a href="screenshots/live-navigation-wallpapers-250.jpg"><img src="screenshots/live-navigation-wallpapers-250.jpg" width="880" alt="Velmaro View 2.5.0: чёткое изображение, название файла, стрелки и плавная лента миниатюр"></a>
 </div>
 
-<sub>Реальный интерфейс 2.5.0 на демонстрационной графике проекта, не макет.</sub>
+<sub>Реальный интерфейс 2.5.0: просмотр фотографии из коллекции обоев, без макетов. / Actual 2.5.0 interface displaying a wallpaper photo.</sub>
 
 ## Обзор / At a glance
 
